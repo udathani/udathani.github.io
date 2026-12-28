@@ -3270,6 +3270,16 @@
       "btc_idr": 907565012,
       "source": "BTC: CoinGecko (USD+IDR)",
       "created_at_utc": "2026-12-27T01:19:24.508Z"
+    },
+    {
+      "date": "2026-12-28",
+      "fng_value": 13,
+      "fng_label": "Extreme Fear",
+      "fng_timestamp": 1798416000,
+      "btc_usd": 49066,
+      "btc_idr": 904585429,
+      "source": "BTC: CoinGecko (USD+IDR)",
+      "created_at_utc": "2026-12-28T00:51:02.372Z"
     }
   ]
 }
